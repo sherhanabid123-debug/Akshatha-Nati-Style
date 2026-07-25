@@ -1,5 +1,7 @@
 # Akshatha Nati Style
 
+**Live site:** [https://akshatha-nati-style.vercel.app](https://akshatha-nati-style.vercel.app)
+
 Website for Akshatha Nati Style, a Nati-style restaurant in Marathahalli, built with plain HTML, CSS, and JavaScript.
 
 ## Features
